@@ -1,0 +1,17 @@
+.gradle/
+.kotlin/
+.idea/
+local.properties
+**/build/
+*.iml
+google-services.json
+*.jks
+*.keystore
+keystore.properties
+*.apk
+*.aab
+.env
+.env.*
+*.pem
+*.p12
+*firebase-adminsdk*.json
